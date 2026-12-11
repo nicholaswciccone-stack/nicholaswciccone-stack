@@ -12,7 +12,7 @@ I'm a biomedical engineering student at UC Irvine. I transferred from College of
 ## Other things I've worked on
 
 - NASA HASP 2026 at College of the Canyons. I designed the payload housing in SolidWorks for a student payload testing how materials hold up to radiation at high altitude.
-- A remote-controlled 360° launcher for the COC Tech Club. I designed and 3D-printed the housing and rotating mechanism, and helped with the C++ motor control code.
+
 
 ## Skills
 
