@@ -2,7 +2,7 @@
 
 I'm a biomedical engineering student at UC Irvine. I transferred from College of the Canyons and I'm graduating in 2028. My favorite projects so far have both been about getting a clean heart signal out of a noisy sensor: a photoresistor inside a 3D-printed finger clip, and an ECG from someone rolling over in their sleep.
 
-**Looking for:** a Summer 2027 internship in biomedical engineering.
+
 
 ## Projects
 
