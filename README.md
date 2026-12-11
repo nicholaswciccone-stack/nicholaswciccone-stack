@@ -23,5 +23,5 @@ I'm a biomedical engineering student at UC Irvine. I transferred from College of
 
 ## Contact
 
-- LinkedIn: [nicholas-ciccone-193686383](https://www.linkedin.com/in/nicholas-ciccone-193686383)
+- LinkedIn: [linkedin.com/in/nicholas-ciccone-](https://www.linkedin.com/in/nicholas-ciccone-)
 - Email: nciccone@uci.edu
